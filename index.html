@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+
+  <body>
+    <form id="form" action="">
+      Создание заказа
+      <input class="btn" type="text" placeholder="Адрес" required />
+      <input class="btn" type="text" placeholder="Цена" required />
+      <input class="btn" type="text" placeholder="Получатель" required />
+      <button id="form-btn" class="btn blue-btn" type="submit">Создать</button>
+    </form>
+
+    <div class="buttons" id="buttons buttons--hidden">
+      <button id="buttonPaid" class="btn blue-btn">Заказ оплачен</button>
+      <button id="buttonSent" class="btn blue-btn">Заказ отправлен</button>
+      <button id="buttonGet" class="btn blue-btn">Заказ получен</button>
+    </div>
+    <div class="notifications-container" id="notificationsContainer"></div>
+  </body>
+  <script src="./scripts/script.js"></script>
+</html>
